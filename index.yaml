@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   site24x7:
   - apiVersion: v2
+    appVersion: 22.4.00
+    created: "2026-12-04T10:34:15.616774191Z"
+    description: A Helm chart for Kubernetes
+    digest: 8cae0a563082b0ff5b08d00f6ac690e9ca14256ef286031e56d60e39d6d6146e
+    name: site24x7
+    type: application
+    urls:
+    - site24x7-0.2.10.tgz
+    version: 0.2.10
+  - apiVersion: v2
     appVersion: 22.3.00
     created: "2026-11-19T06:07:30.531268353Z"
     description: A Helm chart for Kubernetes
@@ -256,4 +266,4 @@ entries:
     urls:
     - https://github.com/site24x7/helm-charts/releases/download/site24x7agent-1.0.0/site24x7agent-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-19T06:07:30.5313481Z"
+generated: "2026-12-04T10:34:15.616853489Z"
